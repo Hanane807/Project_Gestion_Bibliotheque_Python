@@ -1,0 +1,4 @@
+7;Zineb;5,4
+9;Hanane;2,3
+5;Nadia;
+2;Fatima;

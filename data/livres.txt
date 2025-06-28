@@ -1,0 +1,7 @@
+1;Les Mésirables;Victor Hugo;1862;Roman;True
+2;Notre-Dame de Paris;Victor Hugo;1831;Roman;False
+3;L'Homme qui rit;Victor Hugo;1869;Histoire;False
+4;La Boite à merveilles;Ahmed Sefrioui;1954;Roman;False
+5;Le Dernier Jour d'un Condamné;Victor Hugo;1829;Roman;False
+6;Antigone;Sophocle;1944;Tragédie;True
+7;La Peste;Albert Camus;1947;Roman;True
